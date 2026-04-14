@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "Universal Highlighter Notes",
+    "description": "Highlight text on web pages, organize it by color, and attach notes visible on hover.",
+    "version": "0.1.0",
+    "permissions": ["storage"],
+    "host_permissions": ["<all_urls>"],
+    "background": {
+        "service_worker": "src/background/service-worker.js"
+    },
+    "action": {
+        "default_title": "Universal Highlighter Notes",
+        "default_popup": "src/popup/popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["src/content/content-script.js"],
+            "run_at": "document_idle"
+        }
+    ]
+}

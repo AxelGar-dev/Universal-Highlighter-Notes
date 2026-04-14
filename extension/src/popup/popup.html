@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Universal Highlighter Notes</title>
+        <link rel="stylesheet" href="./popup.css" />
+    </head>
+    <body>
+        <main class="popup">
+            <p class="eyebrow">Technical base 0.1.0</p>
+            <h1>Universal Highlighter Notes</h1>
+            <p class="lead">
+                Control whether saved highlights are visible on the page and whether selecting text
+                opens the note panel.
+            </p>
+
+            <section class="card">
+                <div class="toggle-row">
+                    <div class="copy-stack">
+                        <h2>Highlights Enabled</h2>
+                        <p>
+                            Turn this on when you want saved highlights to appear and selecting text
+                            to open the note panel immediately.
+                        </p>
+                    </div>
+                    <label class="switch" for="selection-toggle">
+                        <input id="selection-toggle" type="checkbox" />
+                        <span class="switch-track">
+                            <span class="switch-thumb"></span>
+                        </span>
+                    </label>
+                </div>
+                <p id="toggle-status" class="status-copy" data-state="muted"></p>
+            </section>
+
+            <section class="card">
+                <h2>How to Use It</h2>
+                <ol>
+                    <li>Enable the mode when you want saved highlights to appear on the page.</li>
+                    <li>Select a word, phrase, or short paragraph.</li>
+                    <li>Choose one of the five colors.</li>
+                    <li>Save a short note if you need context.</li>
+                    <li>Hover the highlight to read, edit, or delete it.</li>
+                </ol>
+            </section>
+
+            <section class="card">
+                <h2>Current Scope</h2>
+                <p>
+                    This first build is meant for blogs, articles, and documentation with relatively
+                    stable HTML. It does not target PDFs or complex editors yet.
+                </p>
+            </section>
+        </main>
+        <script src="./popup.js"></script>
+    </body>
+</html>
